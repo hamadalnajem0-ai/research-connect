@@ -1,0 +1,7 @@
+{
+  "machine learning": ["ml", "machine learning", "ai", "artificial intelligence", "deep learning", "neural networks"],
+  "data science": ["data analysis", "statistics", "r", "python", "pandas", "data visualization"],
+  "clinical research": ["clinical trials", "gcp", "patient recruitment", "irb"],
+  "oncology": ["cancer", "oncology", "tumor", "hematology"],
+  "cardiology": ["heart", "cardiology", "cardiovascular"]
+}
